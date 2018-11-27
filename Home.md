@@ -8,15 +8,17 @@
 
 CentOS7 기반의 Docker images에 APM(Apache2 & Php7 & MariaDB 10)를 설치한다.
 
-Prerequisites (준비사항)
+* Prerequisites (준비사항)
 
-Step1
+CentOS7 기반 Docker 받기
 
-Step2
+* Step1
 
-Step3
+* Step2
 
-Step4
+* Step3
+
+* Step4
 
 Step5
 
